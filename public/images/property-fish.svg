@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" fill="none">
+  <defs>
+    <linearGradient id="property-bg" x1="120" y1="30" x2="780" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAFF"/>
+      <stop offset="1" stop-color="#F0DDE2"/>
+    </linearGradient>
+    <linearGradient id="property-photo" x1="330" y1="250" x2="500" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FB4EE"/>
+      <stop offset="1" stop-color="#163B72"/>
+    </linearGradient>
+    <filter id="property-shadow" x="30" y="24" width="840" height="474" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#163B72" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="url(#property-bg)"/>
+  <g filter="url(#property-shadow)">
+    <rect x="55" y="45" width="790" height="420" rx="18" fill="#FFFFFF"/>
+    <path d="M55 64C55 53.507 63.507 45 74 45H826C836.493 45 845 53.507 845 64V96H55V64Z" fill="#fff"/>
+    <circle cx="78" cy="71" r="5" fill="#A6C3F2"/>
+    <circle cx="96" cy="71" r="5" fill="#D7E5F8"/>
+    <circle cx="114" cy="71" r="5" fill="#EFF6FF"/>
+    <rect x="143" y="62" width="463" height="18" rx="9" fill="#F4F8FF"/>
+    <rect x="55" y="96" width="735" height="1" fill="#EAF1FC"/>
+    <rect x="790" y="96" width="55" height="369" fill="#F7FAFF"/>
+    <path d="M80 124L91 113L102 124V141H80V124Z" fill="#2563EB"/>
+    <path d="M85 140V129H97V140" stroke="white" stroke-width="2"/>
+    <text x="110" y="132" fill="#163B72" font-family="Arial, sans-serif" font-size="15" font-weight="700">property fish</text>
+    <rect x="695" y="114" width="78" height="25" rx="12.5" fill="#2563EB"/>
+    <text x="714" y="131" fill="white" font-family="Arial, sans-serif" font-size="9" font-weight="700">Sign in</text>
+    <text x="82" y="181" fill="#163B72" font-family="Arial, sans-serif" font-size="22" font-weight="700">Find a place to call home</text>
+    <text x="82" y="202" fill="#8A747B" font-family="Arial, sans-serif" font-size="11">Explore properties and discover your next move.</text>
+    <rect x="82" y="219" width="664" height="40" rx="10" fill="#FFF" stroke="#E2EBF9"/>
+    <circle cx="104" cy="239" r="7" stroke="#426FAF" stroke-width="2"/>
+    <path d="M109 244L114 249" stroke="#426FAF" stroke-width="2" stroke-linecap="round"/>
+    <text x="125" y="243" fill="#7185A4" font-family="Arial, sans-serif" font-size="10">Search by city, neighborhood, or ZIP</text>
+    <rect x="650" y="225" width="87" height="28" rx="7" fill="#3B82F6"/>
+    <text x="674" y="243" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="700">Search</text>
+    <g>
+      <rect x="82" y="278" width="206" height="143" rx="12" fill="#F7FAFF" stroke="#E4ECF8"/>
+      <rect x="92" y="288" width="186" height="73" rx="8" fill="url(#property-photo)"/>
+      <circle cx="242" cy="307" r="23" fill="#F3D9BB" opacity=".8"/>
+      <path d="M101 346L150 310L194 343L222 323L269 349V361H101V346Z" fill="#D7E5F8" opacity=".92"/>
+      <path d="M132 343L179 313L226 343V358H132V343Z" fill="#2563EB"/>
+      <path d="M154 358V339L179 323L204 339V358H154Z" fill="#EEF4FF"/>
+      <rect x="101" y="372" width="93" height="7" rx="3.5" fill="#163B72"/>
+      <rect x="101" y="385" width="69" height="5" rx="2.5" fill="#CFDCEF"/>
+      <rect x="101" y="399" width="51" height="9" rx="4.5" fill="#F2E3E7"/>
+      <rect x="163" y="399" width="46" height="9" rx="4.5" fill="#F2E3E7"/>
+      <rect x="303" y="278" width="206" height="143" rx="12" fill="#F7FAFF" stroke="#E4ECF8"/>
+      <rect x="313" y="288" width="186" height="73" rx="8" fill="#DFC2B6"/>
+      <rect x="313" y="332" width="186" height="29" rx="0" fill="#A97164"/>
+      <path d="M334 329L369 301L408 329V356H334V329Z" fill="#EEF4FF"/>
+      <path d="M326 330L369 294L416 330" stroke="#2563EB" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="350" y="335" width="15" height="21" rx="2" fill="#A97164"/>
+      <rect x="374" y="335" width="18" height="13" rx="2" fill="#3B82F6"/>
+      <rect x="322" y="372" width="92" height="7" rx="3.5" fill="#163B72"/>
+      <rect x="322" y="385" width="66" height="5" rx="2.5" fill="#CFDCEF"/>
+      <rect x="322" y="399" width="51" height="9" rx="4.5" fill="#F2E3E7"/>
+      <rect x="384" y="399" width="46" height="9" rx="4.5" fill="#F2E3E7"/>
+      <rect x="524" y="278" width="206" height="143" rx="12" fill="#F7FAFF" stroke="#E4ECF8"/>
+      <rect x="534" y="288" width="186" height="73" rx="8" fill="#BAC8C1"/>
+      <rect x="534" y="332" width="186" height="29" fill="#6D8479"/>
+      <path d="M550 346L593 307L641 343L677 317L710 345V361H550V346Z" fill="#E5E8DC"/>
+      <rect x="564" y="328" width="86" height="30" rx="5" fill="#F7F3E8"/>
+      <path d="M554 329L607 299L659 329" stroke="#2563EB" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="544" y="372" width="92" height="7" rx="3.5" fill="#163B72"/>
+      <rect x="544" y="385" width="66" height="5" rx="2.5" fill="#CFDCEF"/>
+      <rect x="544" y="399" width="51" height="9" rx="4.5" fill="#F2E3E7"/>
+      <rect x="606" y="399" width="46" height="9" rx="4.5" fill="#F2E3E7"/>
+    </g>
+  </g>
+  <rect x="690" y="424" width="134" height="28" rx="14" fill="#163B72"/>
+  <text x="716" y="442" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PROPERTY DISCOVERY</text>
+</svg>

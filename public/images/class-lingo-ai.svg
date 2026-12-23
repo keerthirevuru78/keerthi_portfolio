@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" fill="none">
+  <defs>
+    <linearGradient id="class-bg" x1="80" y1="0" x2="830" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8EEF1"/>
+      <stop offset="1" stop-color="#E9D5DB"/>
+    </linearGradient>
+    <linearGradient id="class-card" x1="380" y1="70" x2="730" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="class-shadow" x="28" y="24" width="844" height="474" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#163B72" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="900" height="520" rx="28" fill="url(#class-bg)"/>
+  <g filter="url(#class-shadow)">
+    <rect x="55" y="45" width="790" height="420" rx="18" fill="#FFFFFF"/>
+    <path d="M55 64C55 53.507 63.507 45 74 45H826C836.493 45 845 53.507 845 64V96H55V64Z" fill="white"/>
+    <circle cx="78" cy="71" r="5" fill="#A6C3F2"/>
+    <circle cx="96" cy="71" r="5" fill="#D7E5F8"/>
+    <circle cx="114" cy="71" r="5" fill="#EFF6FF"/>
+    <rect x="143" y="62" width="463" height="18" rx="9" fill="#F4F8FF"/>
+    <rect x="55" y="96" width="112" height="369" fill="#F7FAFF"/>
+    <path d="M82 123L93 112L104 123V140H82V123Z" fill="#2563EB"/>
+    <path d="M87 139V128H99V139" stroke="white" stroke-width="2"/>
+    <text x="111" y="132" fill="#163B72" font-family="Arial, sans-serif" font-size="13" font-weight="700">class lingo</text>
+    <rect x="73" y="162" width="75" height="26" rx="7" fill="#EFF6FF"/>
+    <circle cx="87" cy="175" r="4" fill="#3B82F6"/>
+    <rect x="97" y="172" width="37" height="5" rx="2.5" fill="#536F99"/>
+    <circle cx="87" cy="207" r="4" fill="#CFDCEF"/>
+    <rect x="97" y="204" width="37" height="5" rx="2.5" fill="#CFDCEF"/>
+    <circle cx="87" cy="239" r="4" fill="#CFDCEF"/>
+    <rect x="97" y="236" width="37" height="5" rx="2.5" fill="#CFDCEF"/>
+    <circle cx="87" cy="271" r="4" fill="#CFDCEF"/>
+    <rect x="97" y="268" width="37" height="5" rx="2.5" fill="#CFDCEF"/>
+    <rect x="187" y="113" width="627" height="93" rx="14" fill="url(#class-card)"/>
+    <circle cx="758" cy="132" r="43" fill="white" opacity=".08"/>
+    <circle cx="789" cy="181" r="23" fill="white" opacity=".08"/>
+    <text x="210" y="143" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">LEARNING OVERVIEW</text>
+    <text x="210" y="170" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700">A great day to learn.</text>
+    <text x="210" y="188" fill="#DCEBFF" font-family="Arial, sans-serif" font-size="10">Keep track of classes, activities, and progress.</text>
+    <rect x="709" y="139" width="78" height="27" rx="13.5" fill="white" opacity=".18"/>
+    <text x="725" y="156" fill="white" font-family="Arial, sans-serif" font-size="9" font-weight="700">Dashboard</text>
+    <rect x="187" y="222" width="192" height="76" rx="12" fill="#FFF" stroke="#E4ECF8"/>
+    <rect x="204" y="239" width="30" height="30" rx="9" fill="#EFF6FF"/>
+    <path d="M213 248H225M213 254H225M213 260H222" stroke="#365F9A" stroke-width="2" stroke-linecap="round"/>
+    <text x="244" y="247" fill="#8A747B" font-family="Arial, sans-serif" font-size="9">ACTIVE CLASSES</text>
+    <text x="244" y="271" fill="#163B72" font-family="Arial, sans-serif" font-size="20" font-weight="700">12</text>
+    <rect x="393" y="222" width="192" height="76" rx="12" fill="#FFF" stroke="#E4ECF8"/>
+    <rect x="410" y="239" width="30" height="30" rx="9" fill="#EFF6FF"/>
+    <circle cx="425" cy="249" r="5" stroke="#365F9A" stroke-width="2"/>
+    <path d="M416 263C418 256 432 256 434 263" stroke="#365F9A" stroke-width="2" stroke-linecap="round"/>
+    <text x="450" y="247" fill="#8A747B" font-family="Arial, sans-serif" font-size="9">STUDENTS</text>
+    <text x="450" y="271" fill="#163B72" font-family="Arial, sans-serif" font-size="20" font-weight="700">248</text>
+    <rect x="599" y="222" width="215" height="76" rx="12" fill="#FFF" stroke="#E4ECF8"/>
+    <rect x="616" y="239" width="30" height="30" rx="9" fill="#EFF6FF"/>
+    <path d="M622 260L627 253L632 257L640 246" stroke="#365F9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="656" y="247" fill="#8A747B" font-family="Arial, sans-serif" font-size="9">ACTIVITIES</text>
+    <text x="656" y="271" fill="#163B72" font-family="Arial, sans-serif" font-size="20" font-weight="700">36</text>
+    <rect x="187" y="314" width="386" height="128" rx="12" fill="#FFF" stroke="#E4ECF8"/>
+    <text x="205" y="338" fill="#163B72" font-family="Arial, sans-serif" font-size="12" font-weight="700">Learning activities</text>
+    <text x="205" y="360" fill="#7185A4" font-family="Arial, sans-serif" font-size="9">Weekly activity overview</text>
+    <path d="M219 411V394M258 411V378M297 411V385M336 411V368M375 411V390M414 411V374M453 411V360M492 411V382M531 411V371" stroke="#3B82F6" stroke-width="12" stroke-linecap="round"/>
+    <path d="M219 411V402M258 411V391M297 411V396M336 411V380M375 411V400M414 411V387M453 411V375M492 411V394M531 411V386" stroke="#E6B9C2" stroke-width="12" stroke-linecap="round"/>
+    <rect x="588" y="314" width="226" height="128" rx="12" fill="#FFF" stroke="#E4ECF8"/>
+    <text x="607" y="338" fill="#163B72" font-family="Arial, sans-serif" font-size="12" font-weight="700">Recent activity</text>
+    <circle cx="616" cy="365" r="9" fill="#EFF6FF"/>
+    <circle cx="616" cy="394" r="9" fill="#E9D8F0"/>
+    <circle cx="616" cy="423" r="9" fill="#DDEDE6"/>
+    <rect x="633" y="360" width="94" height="5" rx="2.5" fill="#536F99"/>
+    <rect x="633" y="370" width="71" height="4" rx="2" fill="#CFDCEF"/>
+    <rect x="633" y="389" width="116" height="5" rx="2.5" fill="#536F99"/>
+    <rect x="633" y="399" width="66" height="4" rx="2" fill="#CFDCEF"/>
+    <rect x="633" y="418" width="103" height="5" rx="2.5" fill="#536F99"/>
+    <rect x="633" y="428" width="80" height="4" rx="2" fill="#CFDCEF"/>
+  </g>
+  <rect x="682" y="424" width="142" height="28" rx="14" fill="#163B72"/>
+  <text x="706" y="442" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1">LEARNING PLATFORM</text>
+</svg>
