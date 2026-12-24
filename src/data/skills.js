@@ -16,6 +16,7 @@ import {
   SiNodedotjs,
   SiPostgresql,
   SiPostman,
+  SiPython,
   SiReact,
   SiRedux,
   SiTailwindcss,
@@ -39,6 +40,7 @@ export const skillGroups = [
     skills: [
       ["JavaScript", SiJavascript],
       ["TypeScript", SiTypescript],
+      ["Python", SiPython],
     ],
   },
   {

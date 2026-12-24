@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from "framer-motion";
 const iconColors = {
   JavaScript: "#E5C72E",
   TypeScript: "#3178C6",
+  Python: "#3776AB",
   "React.js": "#149ECA",
   "Next.js": "#111827",
   HTML5: "#E34F26",
